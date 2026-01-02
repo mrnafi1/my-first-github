@@ -1,7 +1,10 @@
 # one time each project to start git
 git init
+
+# 2. every time add 
 git add .
-git commit -m "first commit"
+# every time you commit
+git commit -m "my   commit"
 git branch -M main
 git remote add origin https://github.com/mrnafi1/my-first-github.git
 git push -u origin main
